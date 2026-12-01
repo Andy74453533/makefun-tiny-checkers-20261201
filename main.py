@@ -22,7 +22,7 @@ for i in range(32):
  MB+=[100+[0,0,2,4,7,11,16,0][r]+(3 if 2<=r<=5 and 2<=f<=5 else 0)-(f==0 or f==7)+(8 if r==0 and f in(2,6) else 4 if r==0 and f==4 else 0)]
  KB+=[124+3*(min(f,7-f)+min(r,7-r))]
 V=[0,MB,KB,[-MB[31-i]for i in range(32)],[-KB[31-i]for i in range(32)]]
-T={};H={};N=[0];LIM=16000;MATE=100000
+T={};H={};N=[0];LIM=20000;MATE=100000
 class X(Exception):pass
 def C(p):return len(p)>2 or abs((p[1]>>2)-(p[0]>>2))==2
 def W(b,p):
